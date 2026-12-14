@@ -7,6 +7,7 @@ Slide 18 — SKU & HERO PRODUCTS. Render 3 PNG (full-base, weighted N=2600).
 Nguồn số: tính từ cleaned_dataset.xlsx (Q5.Bumo, Q4.P4W) — xem _sharpen_out*.txt
 Palette đồng bộ charts_competitive.py.
 """
+import os
 import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.font_manager as fm
@@ -23,6 +24,11 @@ _avail={f.name for f in fm.fontManager.ttflist}
 FONT=next((f for f in ['Segoe UI','Calibri','Arial'] if f in _avail),'DejaVu Sans')
 plt.rcParams.update({'font.family':FONT,'font.size':11,'text.color':TEXT,
                      'axes.edgecolor':BORDER,'savefig.dpi':220})
+
+_HERE = os.path.dirname(os.path.abspath(__file__))
+_OUT_DIR = os.path.abspath(os.path.join(_HERE, '..', '..', '..', 'outputs', 'figures', os.path.basename(_HERE)))
+os.makedirs(_OUT_DIR, exist_ok=True)
+def _out(name): return os.path.join(_OUT_DIR, name)
 
 def _clean(ax):
     for s in ['top','right','left']: ax.spines[s].set_visible(False)
@@ -68,7 +74,7 @@ def chart_redocean():
                  fontsize=11.5,fontweight='bold',color=TEXT,loc='left',pad=10)
     fig.text(0.01,-0.02,'BUMO (Q5, weighted, N=2.600). Top-2 SKU chanh nắm nửa thị trường → Cozy không nên đối đầu chanh.',
              fontsize=8,color=SUB)
-    fig.savefig('sku_redocean.png',bbox_inches='tight',transparent=True); plt.close(fig)
+    fig.savefig(_out('sku_redocean.png'),bbox_inches='tight',transparent=True); plt.close(fig)
 
 # ============ 2) HERO VẢI — fruit-only BUMO + conversion ============
 def chart_herovai():
@@ -114,7 +120,7 @@ def chart_herovai():
              fontsize=8,color=SUB)
     fig.suptitle('Hero Vải: vị trái cây mạnh & hiệu quả nhất — gánh 95% BUMO của Cozy',
                  fontsize=11.8,fontweight='bold',x=0.01,ha='left',y=1.04)
-    fig.savefig('sku_herovai.png',bbox_inches='tight',transparent=True); plt.close(fig)
+    fig.savefig(_out('sku_herovai.png'),bbox_inches='tight',transparent=True); plt.close(fig)
 
 # ============ 3) SKU #2 ĐÀO — cầu thật, convert được, headroom ============
 def chart_dao():
@@ -150,7 +156,7 @@ def chart_dao():
     axR.text(0+wd/2+0.07,9.5,'headroom\nrelaunch',fontsize=8.2,color=GOLD_DEEP,fontweight='bold',va='center')
     fig.suptitle('SKU #2 = Đào Sả: cầu thật & đã chứng minh convert (C2 Đào) — Cozy relaunch, gate CLT ≥70%',
                  fontsize=11,fontweight='bold',x=0.01,ha='left',y=1.04)
-    fig.savefig('sku_dao.png',bbox_inches='tight',transparent=True); plt.close(fig)
+    fig.savefig(_out('sku_dao.png'),bbox_inches='tight',transparent=True); plt.close(fig)
 
 if __name__=='__main__':
     chart_redocean(); chart_herovai(); chart_dao()

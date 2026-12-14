@@ -1,25 +1,24 @@
 # 🥈 1st RUNNER-UP — myInsight - MDS Datathon Challenge 2026
-## Phân Tích Sức Khỏe Thương Hiệu & Chiến Lược Tăng Trưởng Cho Trà Cozy (RTD Tea Vietnam)
+## Phân Tích Sức Khỏe Thương Hiệu & Chiến Lược Tăng Trưởng Cho Trà Cozy
 
 <div align="center">
+<p align="center">
+  <a href="requirements.txt"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&labelColor=555555&logo=python&logoColor=white" alt="Python 3.10+" height="20" /></a>
+  <a href="requirements.txt"><img src="https://img.shields.io/badge/Pandas-2.0%2B-150458?style=flat&labelColor=555555&logo=pandas&logoColor=white" alt="Pandas 2.0+" height="20" /></a>
+  <a href="requirements.txt"><img src="https://img.shields.io/badge/NumPy-1.24%2B-013243?style=flat&labelColor=555555&logo=numpy&logoColor=white" alt="NumPy 1.24+" height="20" /></a>
+  <a href="requirements.txt"><img src="https://img.shields.io/badge/Matplotlib-3.7%2B-11557C?style=flat&labelColor=555555&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjEiIHk9IjkiIHdpZHRoPSIzIiBoZWlnaHQ9IjYiIHJ4PSIwLjUiLz48cmVjdCB4PSI2IiB5PSI0IiB3aWR0aD0iMyIgaGVpZ2h0PSIxMSIgcng9IjAuNSIvPjxyZWN0IHg9IjExIiB5PSIxIiB3aWR0aD0iMyIgaGVpZ2h0PSIxNCIgcng9IjAuNSIvPjwvc3ZnPg%3D%3D" alt="Matplotlib 3.7+" height="20" /></a>
+  <a href="dashboards/brand_funnel_interactive.html"><img src="https://img.shields.io/badge/Chart.js-4.4.1-FF6384?style=flat&labelColor=555555&logo=chartdotjs&logoColor=white" alt="Chart.js 4.4.1" height="20" /></a>
+</p>
 
-[![Competition](https://img.shields.io/badge/Competition-myInsight%20--%20MDS%20Datathon%20Challenge%202026-0052CC?style=for-the-badge&logo=target)](https://www.facebook.com/MDS.Ftu2)
-[![Organizer](https://img.shields.io/badge/Host-FTU2-orange?style=for-the-badge)](https://www.facebook.com/ftuhcmcity)
-[![Award](https://img.shields.io/badge/Award-1ST%20RUNNER--UP%20(%C3%81%20QU%C3%82N)-silver?style=for-the-badge&logo=medal)](https://www.facebook.com/photo/?fbid=1332448379013847&set=a.609148298010529)
-[![Team](https://img.shields.io/badge/Team-FUU-2ECC71?style=for-the-badge)](https://www.facebook.com/photo/?fbid=1332448379013847&set=a.609148298010529)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python)](requirements.txt)
-
-<br/>
-
-[**Slide Deck Chung Kết**](deliverables/slides/MDS_FUU_Final_Deck_V3.pdf)
+[**Slide Chung Kết**](deliverables/slides/MDS_FUU_Final_Deck_V3.pdf)
 
 </div>
 
 ---
 
-## THÀNH VIÊN ĐỘI THI (FUU TEAM)
+## THÀNH VIÊN ĐỘI THI
 
-| STT | Họ và Tên | Vai Trò | Đơn Vị | Thông Tin Kết Nối |
+| STT | Họ và Tên | Vai Trò | Đơn Vị | Thông Tin |
 |:---:|:----|:---|:---|:---:|
 | 1 | **Đặng Nguyễn Thu Hà** | **Nhóm trưởng** | Trường ĐH Ngoại Thương Cơ sở II (FTU2) | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dangnguyenthuha/) |
 | 2 | **Lê Chí Hoàng** | **Thành viên** | Trường ĐH Công nghệ Thông tin - ĐHQG-HCM (UIT) | — |
@@ -138,6 +137,7 @@ graph TD
 ```text
 MDS-Datathon-FTU2-2026/
 ├── README.md                           # Hồ sơ dự án & tài liệu tổng quan
+├── LICENSE                             # Giấy phép mã nguồn mở (MIT)
 ├── requirements.txt                    # Thư viện Python phụ thuộc
 ├── .gitignore                          # Cấu hình bỏ qua cache, file tạm
 │
@@ -164,32 +164,29 @@ MDS-Datathon-FTU2-2026/
 │   │   ├── MDS_FUU_Final_Deck_V3.pdf       # Slide thuyết trình Vòng Chung kết (31 trang)
 │   │   └── MDS_FUU_Preliminary_Deck_V2.pdf # Slide thuyết trình Vòng Sơ loại
 │   └── achievements/
-│       ├── certificate_runner_up_mds2026.png # Chứng nhận Á Quân (1st Runner-up)
-│       └── FTU_huynh_trung_nghia.jpg         # Ảnh thành viên Huỳnh Trung Nghĩa (FUU Team)
+│       └── certificate_runner_up_mds2026.png # Chứng nhận Á Quân (1st Runner-up)
 │
-├── src/                                # Toàn bộ mã nguồn Python
-│   ├── pipeline/
-│   │   └── clean_data_pipeline.py      # Pipeline tự động hóa làm sạch dataset
-│   └── charts/                         # 37 scripts sinh biểu đồ tương ứng với Slide Deck V3
-│       ├── slide03_segmentation_matrix/    # Ma trận phân khúc & độ hấp dẫn thị trường
-│       ├── slide05_consumer_profile/       # Chân dung người dùng & cơ hội Miền Bắc
-│       ├── slide06_brand_funnel/           # Phễu chuyển đổi các thương hiệu
-│       ├── slide07_root_cause_barriers/    # Phân cụm rào cản gốc rễ của Cozy
-│       ├── slide08_image_void/             # Bản đồ khoảng trống hình tượng (Image Void Heatmap)
-│       ├── slide08b_persona/               # Chân dung khách hàng mục tiêu & nhóm cần tái chiếm
-│       ├── slide09_touchpoint/             # Điểm chạm truyền thông (Touchpoint Analysis)
-│       ├── slide10_availability/           # Rào cản sẵn có tại điểm bán & độ phủ kênh
-│       ├── slide11_sku_hero/               # Phân tích danh mục Hero SKU (Trà Vải vs Trà Đào)
-│       ├── slide13_positioning/            # Ngôi nhà định vị thương hiệu (Brand House)
-│       ├── slide15_roadmap/                # Lộ trình triển khai chiến lược 2026–2027
-│       ├── slide16_value_chain_pillars/    # Ngân sách, sizing & 3 trụ cột chuỗi giá trị
-│       ├── exploratory/                    # Các script phân tích mở rộng & thống kê mô tả
-│       └── misc/                           # Biểu đồ bổ trợ
+├── outputs/                            # Toàn bộ biểu đồ & kết quả xuất ra từ mã nguồn
+│   ├── figures/                        # Ảnh biểu đồ (.png) phân loại theo từng slide
+│   └── exploratory/                    # Bảng tổng hợp (.csv), ghi chú & heatmap khám phá
 │
-└── archives/                           # Lưu trữ an toàn các file nén nguyên bản
-    ├── V2_VISUALIZATION_backup.zip
-    ├── V3_Figures_Code_backup.zip
-    └── V2_Barrier_Strategy_Solution_backup.zip
+└── src/                                # Toàn bộ mã nguồn Python
+    ├── pipeline/
+    │   └── clean_data_pipeline.py      # Pipeline tự động hóa làm sạch dataset
+    └── charts/                         # 17 scripts sinh biểu đồ cho Slide Deck V3 & phân tích khám phá
+        ├── slide03_segmentation_matrix/    # Ma trận phân khúc & độ hấp dẫn thị trường
+        ├── slide05_consumer_profile/       # Chân dung người dùng & cơ hội Miền Bắc
+        ├── slide06_brand_funnel/           # Phễu chuyển đổi các thương hiệu
+        ├── slide07_root_cause_barriers/    # Phân cụm rào cản gốc rễ của Cozy
+        ├── slide08_image_void/             # Bản đồ khoảng trống hình tượng (Image Void Heatmap)
+        ├── slide08b_persona/               # Chân dung khách hàng mục tiêu & nhóm cần tái chiếm
+        ├── slide09_touchpoint/             # Điểm chạm truyền thông (Touchpoint Analysis)
+        ├── slide10_availability/           # Rào cản sẵn có tại điểm bán & độ phủ kênh
+        ├── slide11_sku_hero/               # Phân tích danh mục Hero SKU (Trà Vải vs Trà Đào)
+        ├── slide13_positioning/            # Ngôi nhà định vị thương hiệu (Brand House)
+        ├── slide15_roadmap/                # Lộ trình triển khai chiến lược 2026–2027
+        ├── slide16_value_chain_pillars/    # Ngân sách, sizing & 3 trụ cột chuỗi giá trị
+        └── exploratory/                    # Các script phân tích mở rộng & thống kê mô tả
 ```
 
 ---
@@ -218,25 +215,25 @@ Tất cả 37 biểu đồ trong Slide Deck Vòng Chung Kết [`deliverables/sli
 
 | Trang Slide | Phân Khu Phân Tích | Tên File Ảnh Biểu Đồ | File Mã Nguồn Tương Ứng |
 |:---:|:---|:---|:---|
-| **Trang 5** | Ma Trận Phân Khúc | [`s3_segmatrix.png`](src/charts/slide03_segmentation_matrix/s3_segmatrix.png) | [`charts_slide3_matrix.py`](src/charts/slide03_segmentation_matrix/charts_slide3_matrix.py) |
-| **Trang 7** | Chân Dung & Quy Mô | [`s5_cozy_reach_region.png`](src/charts/slide05_consumer_profile/s5_cozy_reach_region.png) | [`charts_slide5.py`](src/charts/slide05_consumer_profile/charts_slide5.py) |
-| **Trang 7** | Phễu Thương Hiệu | [`s6_funnel.png`](src/charts/slide06_brand_funnel/s6_funnel.png) | [`charts_slide7.py`](src/charts/slide06_brand_funnel/charts_slide7.py) |
-| **Trang 8** | Tỷ Lệ Chuyển Đổi | [`s6_conversion.png`](src/charts/slide06_brand_funnel/s6_conversion.png) | [`charts_slide7.py`](src/charts/slide06_brand_funnel/charts_slide7.py) |
-| **Trang 8** | Đối Sánh Phễu | [`s6_funnel_compare.png`](src/charts/slide06_brand_funnel/s6_funnel_compare.png) | [`charts_slide7.py`](src/charts/slide06_brand_funnel/charts_slide7.py) |
-| **Trang 9** | Rào Cản Chuyển Đổi | [`s7_barriers_cluster.png`](src/charts/slide07_root_cause_barriers/s7_barriers_cluster.png) | [`charts_slide7.py`](src/charts/slide07_root_cause_barriers/charts_slide7.py) |
-| **Trang 10** | Khoảng Trống Hình Tượng | [`s8_attr_heatmap.png`](src/charts/slide08_image_void/s8_attr_heatmap.png) | [`charts_slide8.py`](src/charts/slide08_image_void/charts_slide8.py) |
-| **Trang 10** | Dumbbell Thuộc Tính | [`s8_dumbbell.png`](src/charts/slide08_image_void/s8_dumbbell.png) | [`charts_slide8.py`](src/charts/slide08_image_void/charts_slide8.py) |
-| **Trang 11** | Điểm Chạm & TOM | [`s9_tom.png`](src/charts/slide09_touchpoint/s9_tom.png), [`s9_touchpoint.png`](src/charts/slide09_touchpoint/s9_touchpoint.png) | [`charts_slide9.py`](src/charts/slide09_touchpoint/charts_slide9.py) |
-| **Trang 12** | Sẵn Có & In-store | [`s10_barrier.png`](src/charts/slide10_availability/s10_barrier.png), [`s10_instore.png`](src/charts/slide10_availability/s10_instore.png) | [`charts_slide10.py`](src/charts/slide10_availability/charts_slide10.py) |
-| **Trang 14** | Tăng Trưởng Nhóm Tuổi | [`s5_cozy_p4w_age_yoy.png`](src/charts/slide05_consumer_profile/s5_cozy_p4w_age_yoy.png) | [`charts_slide5.py`](src/charts/slide05_consumer_profile/charts_slide5.py) |
-| **Trang 16** | Chân Dung Persona | [`s8b_persona.png`](src/charts/slide08b_persona/s8b_persona.png) | [`charts_slide8b.py`](src/charts/slide08b_persona/charts_slide8b.py) |
-| **Trang 17** | Cơ Hội Miền Bắc | [`s5_scale_opportunity_north.png`](src/charts/slide05_consumer_profile/s5_scale_opportunity_north.png) | [`chart_scale_opportunity_north.py`](src/charts/slide05_consumer_profile/chart_scale_opportunity_north.py) |
-| **Trang 19** | SKU Hero Trà Vải | [`sku_herovai.png`](src/charts/slide11_sku_hero/sku_herovai.png) | [`charts_sku_hero.py`](src/charts/slide11_sku_hero/charts_sku_hero.py) |
-| **Trang 20** | SKU Hero Trà Đào | [`sku_dao.png`](src/charts/slide11_sku_hero/sku_dao.png) | [`charts_sku_hero.py`](src/charts/slide11_sku_hero/charts_sku_hero.py) |
-| **Trang 22** | Brand House Định Vị | [`s13_house.png`](src/charts/slide13_positioning/s13_house.png) | [`charts_slide13.py`](src/charts/slide13_positioning/charts_slide13.py) |
-| **Trang 24** | Lộ Trình Thực Thi | [`s15_roadmap.png`](src/charts/slide15_roadmap/s15_roadmap.png) | [`charts_slide15.py`](src/charts/slide15_roadmap/charts_slide15.py) |
-| **Trang 29** | Ngân Sách & Sizing | [`s16_budget_v2.png`](src/charts/slide16_value_chain_pillars/s16_budget_v2.png), [`s16_sizing.png`](src/charts/slide16_value_chain_pillars/s16_sizing.png) | [`charts_slide16.py`](src/charts/slide16_value_chain_pillars/charts_slide16.py) |
-| **Trang 31** | 3 Trụ Cột Chuỗi Giá Trị | [`s16_pillar1_product.png`](src/charts/slide16_value_chain_pillars/s16_pillar1_product.png) | [`charts_slide16.py`](src/charts/slide16_value_chain_pillars/charts_slide16.py) |
+| **Trang 5** | Ma Trận Phân Khúc | [`s3_segmatrix.png`](outputs/figures/slide03_segmentation_matrix/s3_segmatrix.png) | [`charts_slide3_matrix.py`](src/charts/slide03_segmentation_matrix/charts_slide3_matrix.py) |
+| **Trang 7** | Chân Dung & Quy Mô | [`s5_cozy_reach_region.png`](outputs/figures/slide05_consumer_profile/s5_cozy_reach_region.png) | [`charts_slide5.py`](src/charts/slide05_consumer_profile/charts_slide5.py) |
+| **Trang 7** | Phễu Thương Hiệu | [`s6_funnel.png`](outputs/figures/slide06_brand_funnel/s6_funnel.png) | [`charts_slide6.py`](src/charts/slide06_brand_funnel/charts_slide6.py) |
+| **Trang 8** | Tỷ Lệ Chuyển Đổi | [`s6_conversion.png`](outputs/figures/slide06_brand_funnel/s6_conversion.png) | [`charts_slide6.py`](src/charts/slide06_brand_funnel/charts_slide6.py) |
+| **Trang 8** | Đối Sánh Phễu | [`s6_funnel_compare.png`](outputs/figures/slide06_brand_funnel/s6_funnel_compare.png) | [`charts_slide6.py`](src/charts/slide06_brand_funnel/charts_slide6.py) |
+| **Trang 9** | Rào Cản Chuyển Đổi | [`s7_barriers_cluster.png`](outputs/figures/slide07_root_cause_barriers/s7_barriers_cluster.png) | [`charts_slide7.py`](src/charts/slide07_root_cause_barriers/charts_slide7.py) |
+| **Trang 10** | Khoảng Trống Hình Tượng | [`s8_attr_heatmap.png`](outputs/figures/slide08_image_void/s8_attr_heatmap.png) | [`charts_slide8.py`](src/charts/slide08_image_void/charts_slide8.py) |
+| **Trang 10** | Dumbbell Thuộc Tính | [`s8_dumbbell.png`](outputs/figures/slide08_image_void/s8_dumbbell.png) | [`charts_slide8.py`](src/charts/slide08_image_void/charts_slide8.py) |
+| **Trang 11** | Điểm Chạm & TOM | [`s9_tom.png`](outputs/figures/slide09_touchpoint/s9_tom.png), [`s9_touchpoint.png`](outputs/figures/slide09_touchpoint/s9_touchpoint.png) | [`charts_slide9.py`](src/charts/slide09_touchpoint/charts_slide9.py) |
+| **Trang 12** | Sẵn Có & In-store | [`s10_barrier.png`](outputs/figures/slide10_availability/s10_barrier.png), [`s10_instore.png`](outputs/figures/slide10_availability/s10_instore.png) | [`charts_slide10.py`](src/charts/slide10_availability/charts_slide10.py) |
+| **Trang 14** | Tăng Trưởng Nhóm Tuổi | [`s5_cozy_p4w_age_yoy.png`](outputs/figures/slide05_consumer_profile/s5_cozy_p4w_age_yoy.png) | [`charts_slide5.py`](src/charts/slide05_consumer_profile/charts_slide5.py) |
+| **Trang 16** | Chân Dung Persona | [`s8b_persona.png`](outputs/figures/slide08b_persona/s8b_persona.png) | [`charts_slide8b.py`](src/charts/slide08b_persona/charts_slide8b.py) |
+| **Trang 17** | Cơ Hội Miền Bắc | [`s5_scale_opportunity_north.png`](outputs/figures/slide05_consumer_profile/s5_scale_opportunity_north.png) | [`chart_scale_opportunity_north.py`](src/charts/slide05_consumer_profile/chart_scale_opportunity_north.py) |
+| **Trang 19** | SKU Hero Trà Vải | [`sku_herovai.png`](outputs/figures/slide11_sku_hero/sku_herovai.png) | [`charts_sku_hero.py`](src/charts/slide11_sku_hero/charts_sku_hero.py) |
+| **Trang 20** | SKU Hero Trà Đào | [`sku_dao.png`](outputs/figures/slide11_sku_hero/sku_dao.png) | [`charts_sku_hero.py`](src/charts/slide11_sku_hero/charts_sku_hero.py) |
+| **Trang 22** | Brand House Định Vị | [`s13_house.png`](outputs/figures/slide13_positioning/s13_house.png) | [`charts_slide13.py`](src/charts/slide13_positioning/charts_slide13.py) |
+| **Trang 24** | Lộ Trình Thực Thi | [`s15_roadmap.png`](outputs/figures/slide15_roadmap/s15_roadmap.png) | [`charts_slide15.py`](src/charts/slide15_roadmap/charts_slide15.py) |
+| **Trang 29** | Ngân Sách & Sizing | [`s16_budget_v2.png`](outputs/figures/slide16_value_chain_pillars/s16_budget_v2.png), [`s16_sizing.png`](outputs/figures/slide16_value_chain_pillars/s16_sizing.png) | [`charts_slide16.py`](src/charts/slide16_value_chain_pillars/charts_slide16.py) |
+| **Trang 31** | 3 Trụ Cột Chuỗi Giá Trị | [`s16_pillar1_product.png`](outputs/figures/slide16_value_chain_pillars/s16_pillar1_product.png) | [`charts_slide16.py`](src/charts/slide16_value_chain_pillars/charts_slide16.py) |
 
 ---
 
@@ -278,7 +275,7 @@ Mỗi script tạo biểu đồ đều hoạt động độc lập và tự đ�
 python src/charts/slide05_consumer_profile/chart_scale_opportunity_north.py
 
 # Sinh biểu đồ phễu chuyển đổi thương hiệu (Slide 7 - 8)
-python src/charts/slide06_brand_funnel/charts_slide7.py
+python src/charts/slide06_brand_funnel/charts_slide6.py
 
 # Sinh biểu đồ rào cản gốc rễ chuyển đổi (Slide 9)
 python src/charts/slide07_root_cause_barriers/charts_slide7.py
@@ -286,13 +283,11 @@ python src/charts/slide07_root_cause_barriers/charts_slide7.py
 # Sinh biểu đồ sản phẩm chủ lực SKU Hero (Slide 19 - 20)
 python src/charts/slide11_sku_hero/charts_sku_hero.py
 ```
+
 ---
 
 ## 9. BẢN QUYỀN & THÔNG TIN LIÊN HỆ
 
-- **Đội ngũ thực hiện**: **Team FUU**
-  - **Đặng Nguyễn Thu Hà** — [LinkedIn Profile](https://www.linkedin.com/in/dangnguyenthuha/)
-  - **Lê Chí Hoàng**
-  - **Huỳnh Trung Nghĩa** — [LinkedIn Profile](https://www.linkedin.com/in/solvarhuynh/)
-- **Đơn vị tổ chức cuộc thi**: [CLB Khoa học Dữ liệu MDS](https://www.facebook.com/MDS.Ftu2) — [Trường Đại học Ngoại Thương Cơ sở II tại TP.HCM (FTU2)](https://www.facebook.com/ftuhcmcity)
-- **Mục đích chia sẻ**: Kho lưu trữ mở phục vụ mục đích học thuật, nghiên cứu phương pháp luận và tham khảo chuyên môn cho các kỳ thi Datathon & Marketing Analytics.
+- **Giấy phép**: Dự án được phát hành theo giấy phép [MIT License](LICENSE).
+- **Đội thi**: **FUU** — *1st Runner-Up, myInsight - MDS Datathon Challenge 2026* (FTU2).
+- **Liên hệ**: Xem thông tin LinkedIn của các thành viên tại mục [Thành Viên Đội Thi](#thành-viên-đội-thi).

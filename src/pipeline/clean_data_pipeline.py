@@ -1,24 +1,3 @@
-"""
-CLEAN DATA PIPELINE — tuân thủ methodology.md
-================================================
-Chạy file này để tạo dataset sạch: cleaned_dataset.xlsx
-
-Thứ tự xử lý:
-  Bước 1: Drop cột 100% null
-  Bước 2: Drop cột zero-variance
-  Bước 3: Xử lý cột trùng .1
-  Bước 4a: En dash → hyphen
-  Bước 4b: Oolong → Olong
-  Bước 4c: Sửa space thừa trong nhãn tần suất
-  Bước 4d: Brandlist strip + deduplicate
-  Bước 5: Chuẩn hóa nhóm tuổi
-  Bước 6: Sửa mâu thuẫn BUMO vs P4W
-  Bước 7: Convert Yes/No → 1/0
-  Bước 8: Tạo ordinal mapping tần suất
-  Bước 9: Tạo weight theo khu vực
-  Ghi chú: Missing by design — không sửa, nhắc lại nguyên tắc
-"""
-
 import os
 import pandas as pd
 
@@ -26,16 +5,25 @@ BASE_DIR = os.path.dirname(__file__)
 RAW_CANDIDATES = [
     os.path.join(BASE_DIR, "..", "..", "data", "raw", "data.xlsx"),
     os.path.join(BASE_DIR, "..", "..", "data", "raw", "myInsight 2026_V2_Dataset.xlsx"),
+    os.path.join(BASE_DIR, "..", "..", "data", "raw", "raw_dataset.csv"),
     os.path.join(BASE_DIR, "..", "data.xlsx"),
-    os.path.join(os.getcwd(), "data", "raw", "data.xlsx")
+    os.path.join(os.getcwd(), "data", "raw", "raw_dataset.csv"),
 ]
-FILE = next((c for c in RAW_CANDIDATES if os.path.exists(c)), RAW_CANDIDATES[0])
+FILE = next((c for c in RAW_CANDIDATES if os.path.exists(c)), RAW_CANDIDATES[2])
 OUTPUT = os.path.abspath(os.path.join(BASE_DIR, "..", "..", "data", "processed", "cleaned_dataset.xlsx"))
 
-print("Loading data...")
-df = pd.read_excel(FILE, sheet_name="Dataset")
-bl = pd.read_excel(FILE, sheet_name="Brandlist - RTDT")
-qnr = pd.read_excel(FILE, sheet_name="QNR - Cozy - Reference for data")
+print(f"Loading data from '{FILE}'...")
+if FILE.lower().endswith(".csv"):
+    df = pd.read_csv(FILE, low_memory=False)
+    if os.path.exists(OUTPUT):
+        bl_existing = pd.read_excel(OUTPUT, sheet_name="Brandlist_Clean")
+        bl = bl_existing.rename(columns={"brand_code": "Brandlist", "brand_name": "Unnamed: 1"})
+    else:
+        p4w_brands = [c.replace("Q4. P4W_", "").strip() for c in df.columns if c.startswith("Q4. P4W_")]
+        bl = pd.DataFrame({"Brandlist": range(1, len(p4w_brands) + 1), "Unnamed: 1": p4w_brands})
+else:
+    df = pd.read_excel(FILE, sheet_name="Dataset")
+    bl = pd.read_excel(FILE, sheet_name="Brandlist - RTDT")
 print(f"Dataset gốc: {df.shape[0]} dòng x {df.shape[1]} cột")
 original_cols = len(df.columns)
 
@@ -156,7 +144,7 @@ print("\n[Bước 4b] Chuẩn hóa Oolong → Olong...")
 oolong_count = sum(1 for c in df.columns if "Oolong" in c)
 df.columns = [c.replace("Oolong", "Olong") for c in df.columns]
 
-for col in ["Q5.Bumo", "Q1.TOM"]:
+for col in ["Q5.Bumo", "Q1.TOM", "Q7. Previous BUMO"]:
     if col in df.columns:
         df[col] = df[col].str.replace("Oolong", "Olong", regex=False)
 print(f"  Đã chuẩn hóa {oolong_count} tên cột + giá trị text")

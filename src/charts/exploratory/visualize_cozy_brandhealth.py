@@ -308,9 +308,10 @@ def write_strategy(scores: pd.DataFrame, output_path: Path) -> None:
 
 
 def main() -> None:
+    repo_root = Path(__file__).resolve().parents[3]
     parser = argparse.ArgumentParser(description="Visualize Cozy brand health heatmap from cleaned_dataset.xlsx")
-    parser.add_argument("--input", default="cleaned_dataset.xlsx", help="Path to cleaned_dataset.xlsx")
-    parser.add_argument("--outdir", default="outputs", help="Output directory")
+    parser.add_argument("--input", default=str(repo_root / "data" / "processed" / "cleaned_dataset.xlsx"), help="Path to cleaned_dataset.xlsx")
+    parser.add_argument("--outdir", default=str(repo_root / "outputs" / "exploratory"), help="Output directory")
     args = parser.parse_args()
 
     input_path = Path(args.input)

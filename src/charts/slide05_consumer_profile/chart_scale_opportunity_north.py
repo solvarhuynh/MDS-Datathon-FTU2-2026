@@ -24,7 +24,9 @@ def _get_data_path():
     return os.path.abspath(os.path.join(_HERE, '..', '..', '..', 'data', 'processed', 'cleaned_dataset.xlsx'))
 
 _DATA = _get_data_path()
-def _out(name): return os.path.join(_HERE, name)
+_OUT_DIR = os.path.abspath(os.path.join(_HERE, '..', '..', '..', 'outputs', 'figures', os.path.basename(_HERE)))
+os.makedirs(_OUT_DIR, exist_ok=True)
+def _out(name): return os.path.join(_OUT_DIR, name)
 
 GOLD='#F2B705'; GOLD_DEEP='#D89A04'; GREEN='#1B7A3D'; GREEN_DEEP='#0E5C2F'
 SAGE_M='#86A892'; SAGE_L='#B6CDBE'; SAGE_XL='#D8E3DC'

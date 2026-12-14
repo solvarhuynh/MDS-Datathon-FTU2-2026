@@ -6,7 +6,9 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, Rectangle
 
 
-OUTDIR = Path("outputs")
+_REPO_ROOT = Path(__file__).resolve().parents[3]
+OUTDIR = _REPO_ROOT / "outputs" / "exploratory"
+OUTDIR.mkdir(parents=True, exist_ok=True)
 
 
 def add_box(ax, x, y, w, h, fc, ec, lw=1.2, radius=0.016):

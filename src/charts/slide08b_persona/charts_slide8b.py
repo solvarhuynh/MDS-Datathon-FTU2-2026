@@ -9,7 +9,9 @@ import matplotlib.font_manager as fm
 from matplotlib.patches import FancyBboxPatch, Circle
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-def _out(n): return os.path.join(_HERE, n)
+_OUT_DIR = os.path.abspath(os.path.join(_HERE, '..', '..', '..', 'outputs', 'figures', os.path.basename(_HERE)))
+os.makedirs(_OUT_DIR, exist_ok=True)
+def _out(n): return os.path.join(_OUT_DIR, n)
 
 GOLD='#F2B705'; GOLD_DEEP='#D89A04'; GREEN='#1B7A3D'; AMBER='#E0902E'; TEAL='#2E7D8A'
 SAGE_D='#5E8268'; SAGE_M='#86A892'; RED='#C0413D'

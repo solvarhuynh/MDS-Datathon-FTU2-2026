@@ -29,7 +29,16 @@ ehthumbs.db
 Thumbs.db
 Desktop.ini
 
-# Temporary files
+# Temporary & lock files
 *.tmp
 *.temp
 temp_*
+~$*
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# Archives
+*.zip
