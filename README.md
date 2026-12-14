@@ -1,4 +1,4 @@
-# 🥈 1st RUNNER-UP (Á QUÂN) — myInsight - MDS Datathon Challenge 2026
+# 🥈 1st RUNNER-UP — myInsight - MDS Datathon Challenge 2026
 ## Phân Tích Sức Khỏe Thương Hiệu & Chiến Lược Tăng Trưởng Cho Trà Cozy (RTD Tea Vietnam)
 
 <div align="center">
